@@ -153,6 +153,10 @@ footer{color:rgba(255,255,255,.75);background:var(--deep);padding:48px 28px 28px
 /* Destination cards alternate their image side while keeping copy fully visible. */
 #flipbook .destinations-page .destination-grid .card[data-stop]{display:grid!important;grid-template-columns:34% minmax(0,66%);grid-template-rows:1fr;grid-column:auto!important;flex:1 1 0;min-width:0;min-height:0;height:auto!important;overflow:hidden}
 #flipbook .destinations-page .destination-grid .card[data-stop]>.photo{grid-column:1;grid-row:1;width:100%;height:auto!important;min-height:0!important;align-self:stretch;overflow:hidden}
+
+/* Keep the paper block visible beneath the rigid front and back covers while they turn. */
+#flipbook{background:linear-gradient(90deg,transparent calc(50% - 2px),rgba(89,76,54,.1) calc(50% - 1px),rgba(255,255,255,.55) 50%,rgba(89,76,54,.1) calc(50% + 1px),transparent calc(50% + 6px)),linear-gradient(90deg,#e7decb 0,#fffdf7 1.5%,#fffdf7 49.15%,#eae2d2 50%,#fffdf7 50.85%,#fffdf7 98.5%,#e7decb 100%)}
+@media(max-width:620px){#flipbook{background:linear-gradient(90deg,#e7decb 0,#fffdf7 1.5%,#fffdf7 98.5%,#e7decb 100%)}}
 #flipbook .destinations-page .destination-grid .card[data-stop]>.photo img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
 #flipbook .destinations-page .destination-grid .card[data-stop]>.cardcopy{grid-column:2;grid-row:1;min-width:0;align-self:center;overflow-wrap:anywhere}
 #flipbook .destinations-page .destination-grid .card[data-stop="1"],
